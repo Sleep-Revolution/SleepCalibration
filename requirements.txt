@@ -1,0 +1,8 @@
+numpy==1.26.4
+pandas
+scikit_learn
+scipy
+tensorflow==2.15.0
+tensorflow_probability[tf]
+
+

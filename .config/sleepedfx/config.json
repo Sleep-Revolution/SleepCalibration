@@ -1,0 +1,20 @@
+{
+    "EnsembleFeatures":1,
+    "SignalFeatures":1,
+    "typemodel":"EnsMLP",
+    "calibration":1,
+    "configtraining":{
+        "batch_size":64,
+        "epochs":100,
+        "validation_split":0.2,
+        "verbose":1
+    },
+    "configload":{
+        "pathcv":"../../0.json",
+        "SleepStage":"sleep-wake",
+        "nameEns":"1S",
+        "EnsembleFeatures":1,
+        "SignalFeatures":1
+    }
+
+}
